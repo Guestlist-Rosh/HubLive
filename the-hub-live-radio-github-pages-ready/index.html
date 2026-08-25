@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Hub Live Radio — Community Radio, East London</title>
+  <meta name="description" content="Inclusive online community radio from East London. Watch live, meet the DJs, discover events and read music news.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png"><link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png"><link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="assets/generated/intro.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div id="hub-intro-root"></div>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="container nav">
+  <a class="brand home-brand" href="index.html" aria-label="The Hub Live Radio home"><img src="assets/images/logo.png" alt="The Hub Live Radio"></a>
+  <button class="menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="nav-links" data-menu aria-label="Main navigation"><span class="social-nav" aria-label="The Hub Live Radio social channels"><a href="https://www.instagram.com/thehubliveradiomedia/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a><a href="https://x.com/TheHubLiveRadio" target="_blank" rel="noopener" aria-label="X"><img src="assets/icons/x.svg" alt=""></a><a href="https://www.facebook.com/thehubliveradio" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a><a href="https://www.tiktok.com/@hubliveradio" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt=""></a></span><a href="#live">Live</a><a href="#shows">Shows</a><a href="events.html">Events</a><a href="news.html">News</a><a href="#mission">Take part</a><a class="account-link" href="account.html">Join / Sign in</a></nav>
+  <a class="listen-mini" href="#live">Listen live</a>
+</div></header>
+
+<main id="main-content">
+  <section class="hero"><div class="container hero-copy">
+    <div class="hero-message reveal"><p class="kicker">Community-powered online radio · East London</p><h1 class="hero-statement"><span>Fresh sounds.</span><span>Real energy.</span><span>One community.</span></h1><p class="lead">A home for DJs, artists, writers and the community. Lock in, join the chat and make your voice heard.</p><div class="actions"><a class="btn primary" href="#live">▶ Watch live</a><a class="btn" href="#shows">Explore shows</a></div></div>
+    <div class="hero-live-card reveal" aria-labelledby="nowShowTitle">
+      <div class="hero-live-media" id="heroLiveMedia"><video class="hero-fallback-video" id="heroFallbackVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/weekly-shows.jpg" aria-label="Highlights from The Hub Live Radio studio"><source src="assets/video/bongos-sax-house.mp4" type="video/mp4"></video><iframe class="hero-stream-frame" id="heroStreamPlayer" title="The Hub Live Radio live stream" scrolling="no" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe><span class="studio-label" id="heroMediaLabel">Inside The Hub</span></div>
+      <div class="now-panel" aria-live="polite"><div class="now-status checking" id="nowStatus"><i></i><span>Checking live channel</span></div><h2 id="nowShowTitle">The Hub Live Radio</h2><p id="nowShowMeta">Studio highlights while we check the live channel.</p><div class="now-next"><span>Up next</span><strong id="nowNextShow">Schedule updates on Instagram</strong><small id="nowNextTime">Follow us for the next live show</small></div><div class="actions"><a class="btn primary" id="heroWatchLink" href="#live">Watch live</a><a class="btn" id="heroListenLink" href="#live">Listen live</a></div></div>
+    </div>
+  </div></section>
+
+  <section class="section live-zone" id="live"><div class="container">
+    <div class="section-head reveal"><div><p class="kicker">On air & in the chat</p><h2>Watch The Hub live</h2></div></div>
+    <div class="live-grid reveal">
+      <div><div class="player-card"><div class="player-frame live-player-shell" id="liveVideoPlayer" data-channel="thehubliveradio" role="region" aria-label="The Hub Live Radio live stream"></div><div class="player-meta"><div><span class="live-badge checking" id="liveBadge"><i></i><span>CHECKING CHANNEL</span></span><h3 class="live-player-title" id="livePlayerTitle">The Hub Live Radio</h3></div><span class="broadcast-note">Live from The Hub studio</span></div></div>
+      <div class="platform-links"><a class="platform-link mixcloud" href="https://www.mixcloud.com/live/TheHubLiveRadio/" target="_blank" rel="noopener"><span><small>Also streaming on</small><br>Mixcloud Live</span><b>↗</b></a><a class="platform-link listen" id="listenLink" href="https://www.thehubliveradio.com/" target="_blank" rel="noopener"><span><small>Audio feed</small><br>Listen live now</span><b>▶</b></a></div></div>
+      <div class="chat-column"><button class="btn chat-toggle" type="button" data-chat-toggle aria-expanded="false" aria-controls="liveChat">Open live chat</button><div class="chat-card" id="liveChat"><iframe loading="lazy" src="https://chat.restream.io/embed?token=fbd9cd0d-b555-4eb9-8ff6-12d7a71c529c" title="The Hub Live Radio chat" allow="clipboard-write"></iframe></div></div>
+    </div>
+    <div class="mixcloud-strip reveal"><iframe loading="lazy" title="Latest shows from The Hub Live Radio on Mixcloud" width="100%" height="120" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&light=1&feed=%2FTheHubLiveRadio%2F" frameborder="0" allow="autoplay"></iframe></div>
+  </div></section>
+
+  <section class="section" id="shows"><div class="container">
+    <div class="section-head reveal"><div><h2>This Week on <span class="plain-brand">The Hub Live Radio</span></h2></div><a class="btn small" href="https://kick.com/thehubliveradio/videos" target="_blank" rel="noopener">All replays on Kick ↗</a></div>
+    <div class="weekly-feature reveal">
+      <div class="weekly-art"><img src="assets/images/weekly-shows.jpg" alt="The Hub Live Radio"><span>Weekly replays</span></div>
+      <div class="replay-rail" id="replayRail"></div>
+    </div>
+  </div></section>
+
+  <section class="section archive" id="archive"><div class="container"><div class="section-head reveal"><div><h2>Show archives</h2></div><a class="btn small" href="https://www.mixcloud.com/TheHubLiveRadio/" target="_blank" rel="noopener">Full Mixcloud archive ↗</a></div><div class="archive-grid reveal" id="mixcloudArchive"></div></div></section>
+
+  <section class="section" id="stories"><div class="container"><div class="section-head reveal"><div><h2>What you need to know</h2></div><a class="btn" href="news.html">Explore all news →</a></div><div class="article-grid featured reveal" id="articlePreview"></div></div></section>
+
+  <section class="section magazine" id="magazine"><div class="container magazine-shell reveal">
+    <div class="magazine-visual"><span class="magazine-stamp">Latest issue</span><img src="assets/images/hub-project-issue-06.png" alt="Physical copy of Issue 06 of The Hub Project magazine" loading="lazy"></div>
+    <div class="magazine-copy"><p class="kicker">The Hub Project magazine</p><h2>Stories with purpose.<br>Made for the community.</h2><p class="lead">Discover Issue 06 of The Hub Project — a community magazine bringing together interviews, art, local stories and voices that deserve to be heard. Every purchase helps support the project’s good causes.</p><div class="magazine-meta"><strong>Issue 06</strong><span>Physical edition</span><b>£5</b></div><div class="actions"><a class="btn primary" href="https://www.thehubproject.co.uk/shop?scrollToProduct=physical-copy-issue-06-the-hub-project-magazine" target="_blank" rel="noopener">Order the latest issue ↗</a><a class="btn" href="https://www.thehubproject.co.uk/" target="_blank" rel="noopener">Visit The Hub Project</a></div></div>
+  </div></section>
+
+  <section class="section events-tease" id="events"><div class="container"><div class="section-head reveal"><div><h2>Events worth showing up for</h2></div><a class="btn small" href="events.html">Explore every event →</a></div><div class="carousel-shell reveal"><div class="carousel-controls"><button type="button" data-event-prev aria-label="Previous events">←</button><span><i></i> Latest saved listings</span><button type="button" data-event-pause aria-label="Pause automatic event movement" aria-pressed="false">Pause</button><button type="button" data-event-next aria-label="Next events">→</button></div><div class="event-carousel" id="eventPreview" aria-live="polite"></div></div></div></section>
+
+  <section class="section life" id="life" hidden><div class="container"><div class="section-head reveal"><div><p class="kicker">Pictures from our world</p><h2>Hub life lately</h2></div></div><div class="life-gallery reveal" id="lifeGallery"></div></div></section>
+
+  <section class="section who" id="djs"><div class="container"><div class="section-head reveal"><div><p class="kicker">Who’s behind the mic?</p><h2>Meet the residents</h2></div><p class="rail-hint">Drag to meet the full lineup →</p></div><div class="scroll-row reveal" id="djRail"></div></div></section>
+
+  <section class="section clips"><div class="container"><div class="section-head reveal"><div><h2>Watch, learn, laugh</h2></div></div><div class="video-grid reveal" id="videoGrid"></div></div></section>
+
+  <section class="section mission" id="mission"><div class="container mission-grid reveal"><div><p class="kicker">Community comes first</p><h2>A station built to open doors</h2><p class="lead mission-lead">The Hub Live Radio gives local creatives a platform while supporting charities and specialist community services. Come as a listener, DJ, writer, volunteer or curious neighbour.</p><div class="actions mission-actions"><a class="btn" href="account.html">Create your profile</a><a class="btn" href="submit.html">Pitch a story</a></div></div><div class="mission-points"><div>✓ Inclusive, enriching and fun</div><div>✓ A platform for overlooked voices</div><div>✓ New music, honest conversation</div><div>✓ Supporting community charities</div></div></div></section>
+</main>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div><img class="footer-logo" src="assets/images/logo.png" alt="The Hub Live Radio"><p>Community-powered online radio from East London.</p></div><div><h4>Listen</h4><a href="#live">Live stream</a><a href="https://kick.com/thehubliveradio/videos">Recent shows</a><a href="https://www.mixcloud.com/TheHubLiveRadio/">Mixcloud archive</a></div><div><h4>Explore</h4><a href="events.html">Events</a><a href="news.html">Music & news</a><a href="#magazine">The Hub Project magazine</a><a href="submit.html">Submit an article</a></div><div><h4>Community</h4><a href="account.html">Join / Sign in</a><a href="https://www.instagram.com/thehubliveradiomedia/">Instagram</a><a href="https://www.yourentry.co.uk">Your Entry tickets</a></div></div><div class="footer-bottom">© <span data-year></span> The Hub Live Radio · Made by Ramsites.</div></div></footer>
+
+<div class="sticky-player" id="stickyPlayer"><button id="audioToggle" aria-label="Play live audio" aria-pressed="false">▶</button><div class="track"><strong>The Hub Live Radio</strong><span id="audioStatus" role="status" aria-live="polite">Live audio feed</span></div><a class="btn small sun" id="stickyListen" href="https://www.thehubliveradio.com/" target="_blank" rel="noopener">Open player</a><button class="sticky-close" id="stickyClose" aria-label="Hide audio player">×</button><audio id="liveAudio" preload="none"></audio></div>
+  <script type="module">try{if(sessionStorage.getItem('hub-intro-seen')!=='1')import('./assets/generated/intro.mjs')}catch{import('./assets/generated/intro.mjs')}</script><script type="module" src="assets/js/home.js"></script>
+</body></html>
